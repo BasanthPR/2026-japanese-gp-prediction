@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \":*)",
+      "Bash(ls -la /Users/basanthyajman/Documents/HUSTLE/F1/f1-japanese-gp/*.py)",
+      "Read(//Users/basanthyajman/Documents/HUSTLE/F1/f1-japanese-gp/**)",
+      "Bash(sort -k2)",
+      "Bash(pip install:*)",
+      "Bash(python main.py)",
+      "Bash(python -c \"from report import generate_pdf; import pandas as pd; import pickle\")"
+    ]
+  }
+}

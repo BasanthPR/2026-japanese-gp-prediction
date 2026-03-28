@@ -1,0 +1,34 @@
+======================================================================
+2026 F1 JAPANESE GP — PREDICTION REPORT
+Suzuka Circuit | March 29, 2026
+======================================================================
+
+ENSEMBLE WIN PROBABILITIES:
+----------------------------------------
+P 1  Kimi Antonelli             55.7%  [Mercedes]
+P 2  George Russell             28.8%  [Mercedes]
+P 3  Oscar Piastri               5.1%  [McLaren]
+P 4  Charles Leclerc             3.8%  [Ferrari]
+P 5  Lando Norris                0.9%  [McLaren]
+P 6  Lewis Hamilton              0.8%  [Ferrari]
+P 7  Franco Colapinto            0.4%  [Alpine]
+P 8  Liam Lawson                 0.3%  [Racing Bulls]
+P 9  Pierre Gasly                0.3%  [Alpine]
+P10  Nico Hulkenberg             0.3%  [Audi]
+P11  Lance Stroll                0.3%  [Aston Martin]
+P12  Esteban Ocon                0.3%  [Haas]
+P13  Fernando Alonso             0.3%  [Aston Martin]
+P14  Max Verstappen              0.3%  [Red Bull]
+P15  Valtteri Bottas             0.3%  [Cadillac]
+P16  Sergio Perez                0.3%  [Cadillac]
+P17  Oliver Bearman              0.3%  [Haas]
+P18  Alexander Albon             0.3%  [Williams]
+P19  Carlos Sainz                0.3%  [Williams]
+P20  Isack Hadjar                0.2%  [Red Bull]
+P21  Gabriel Bortoleto           0.2%  [Audi]
+P22  Arvid Lindblad              0.2%  [Racing Bulls]
+
+TOP 3 PREDICTED PODIUM:
+  P1: Kimi Antonelli (55.7%)
+  P2: George Russell (28.8%)
+  P3: Oscar Piastri (5.1%)
